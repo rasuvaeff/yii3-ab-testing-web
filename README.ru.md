@@ -8,6 +8,10 @@
 [![License](https://img.shields.io/packagist/l/rasuvaeff/yii3-ab-testing-web.svg)](LICENSE.md)
 [English version](README.md)
 
+> **Пакет заморожен.** Он помечен abandoned в пользу
+> [`rasuvaeff/ab-testing-web`](https://packagist.org/packages/rasuvaeff/ab-testing-web): PSR-15 middleware, подписанные cookie и квитанции без привязки к фреймворку; в Yii3 его подключает `rasuvaeff/yii3-ab-testing` ^3.0.
+> Это новый код с новым контрактом, пути обновления с 2.x нет.
+
 Слой веб-идентификации и sticky-вариантов для A/B-тестирования в Yii3. Даёт
 каждому посетителю стабильный subject id (чтобы детерминированное назначение
 сохранялось между визитами), а при необходимости фиксирует субъекта на варианте

@@ -11,6 +11,7 @@
         "sticky",
         "yii3"
     ],
+    "abandoned": "rasuvaeff/ab-testing-web",
     "authors": [
         {
             "name": "Victor Razuvaev",
