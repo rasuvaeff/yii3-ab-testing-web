@@ -8,6 +8,10 @@
 [![License](https://img.shields.io/packagist/l/rasuvaeff/yii3-ab-testing-web.svg)](LICENSE.md)
 [Русская версия](README.ru.md)
 
+> **This package is frozen.** It is marked abandoned in favour of
+> [`rasuvaeff/ab-testing-web`](https://packagist.org/packages/rasuvaeff/ab-testing-web): PSR-15 middleware, signed cookies and receipts without a framework; `rasuvaeff/yii3-ab-testing` ^3.0 wires it into Yii3.
+> It is new code with a new contract, there is no upgrade path from 2.x.
+
 Web identity and sticky-variant layer for Yii3 A/B testing. Gives every visitor a
 stable subject id (so deterministic assignment holds across visits) and, when you
 need it, pins a subject to a variant across weight changes via a signed cookie.

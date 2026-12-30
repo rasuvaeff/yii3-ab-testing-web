@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- The package is frozen and marked abandoned in favour of `rasuvaeff/ab-testing-web`. No code changes.
+
 ## 2.1.3 — 2026-11-27
 
 - Docs: the agent skill no longer claims `SameSite`/`Secure` are constructor parameters of both middlewares: only `SubjectIdMiddleware` takes them, the sticky `ab_variants` cookie is always `SameSite=Lax`.

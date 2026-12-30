@@ -3,6 +3,7 @@
     "description": "Cookie identity and sticky-variant store for Yii3 A/B testing",
     "license": "BSD-3-Clause",
     "type": "library",
+    "abandoned": "rasuvaeff/ab-testing-web",
     "keywords": [
         "ab-testing",
         "experiment",
